@@ -10,42 +10,21 @@
 
 ---
 
-<!-- ABOUT ME CODE BLOCK -->
+<!-- ABOUT ME VISUAL CARD -->
 
 <img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-```python
-class Kavirathna:
-    def __init__(self):
-        self.name        = "Kavirathna Velmurugan"
-        self.location    = "Dindigul, Tamil Nadu 🇮🇳"
-        self.degree      = "B.Tech – AI & Data Science (2027)"
-        self.college     = "SSM Institute of Engineering & Technology"
-        self.email       = "kavirathna125@gmail.com"
+### 🙋‍♂️ About Me
 
-        self.stack = [
-            "Python", "Java", "JavaScript",
-            "React", "Django", "Node.js",
-            "AWS", "ML / NLP", "LLMs"
-        ]
-
-        self.currently_learning = [
-            "LangChain & RAG Pipelines",
-            "Advanced MLOps on AWS",
-            "System Design"
-        ]
-
-        self.fun_fact = (
-            "I once sped up code retrieval "
-            "by ~40% using AST + FAISS 🔍"
-        )
-
-    def motto(self):
-        return "Ship fast. Learn faster. Build what matters. 🚀"
-
-me = Kavirathna()
-print(me.motto())
-```
+- 👨‍💻 &nbsp; I'm **Kavirathna Velmurugan** — AI & ML Engineer from India
+- 📍 &nbsp; Based in **Dindigul, Tamil Nadu 🇮🇳**
+- 🎓 &nbsp; **B.Tech – AI & Data Science** @ SSM Institute of Engineering & Technology *(2027)*
+- 📧 &nbsp; Reach me at **kavirathna125@gmail.com**
+- 🛠️ &nbsp; I build with **Python · React · Django · Node.js · AWS · LLMs**
+- 🌱 &nbsp; Currently learning **LangChain & RAG Pipelines · MLOps · System Design**
+- ⚡ &nbsp; Fun fact: I once sped up code retrieval by **~40%** using AST + FAISS 🔍
+- 💬 &nbsp; Ask me about **AI/ML, Cloud Architecture, Full Stack Dev**
+- 🚀 &nbsp; Motto: *"Ship fast. Learn faster. Build what matters."*
 
 <br clear="right"/>
 
