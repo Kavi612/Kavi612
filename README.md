@@ -1,159 +1,222 @@
-<!-- HERO BANNER -->
+<!-- ================= HERO BANNER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kavirathna%20Velmurugan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%2F%20ML%20Engineer%20%7C%20Cloud%20Architect%20%7C%20Full%20Stack%20Developer&descAlignY=62&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:2563EB,100:06B6D4&height=220&section=header&text=Kavirathna%20Velmurugan&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=34&desc=AI%20%2F%20ML%20Engineer%20%7C%20GenAI%20Builder%20%7C%20Full%20Stack%20Developer&descAlignY=54&descSize=17" width="100%"/>
 </p>
 
-<!-- TYPING HEADER -->
+<!-- ================= TYPING INTRO ================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%21+I'm+Kavirathna+%F0%9F%91%8B;AI+%26+Data+Science+Student+%7C+B.Tech+2027;AWS+Certified+AI+%26+Cloud+Practitioner+%E2%98%81%EF%B8%8F;Building+LLM-Powered+%26+Cloud-Native+Solutions+%F0%9F%9A%80;Turning+Code+into+Intelligence+%F0%9F%A7%A0" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=800&lines=Hey+there%21+I'm+Kavirathna+%F0%9F%91%8B;AI+%26+Data+Science+Engineer+%7C+B.Tech+2027;Building+LLM-Powered+%26+RAG+Applications+%F0%9F%A4%96;Fine-Tuning+Mistral+%2F+LLaMA+with+QLoRA+%F0%9F%94%A5;5+Deployed+AI+SaaS+Products+%E2%80%94+And+Counting+%F0%9F%9A%80;Turning+Ideas+into+Shipped+Products+%E2%9A%A1" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kavi612&label=Profile%20Views&color=6D28D9&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/Kavi612?label=Followers&style=for-the-badge&color=2563EB" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-06B6D4?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-kavi06.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-portfolio--kavi06.vercel.app-181717?style=for-the-badge"/></a>
 </p>
 
 ---
 
-<!-- ABOUT ME VISUAL CARD -->
-
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
 ### 🙋‍♂️ About Me
 
-- 👨‍💻 &nbsp; I'm **Kavirathna Velmurugan** — AI & ML Engineer from India
-- 📍 &nbsp; Based in **Dindigul, Tamil Nadu 🇮🇳**
-- 🎓 &nbsp; **B.Tech – AI & Data Science** @ SSM Institute of Engineering & Technology *(2027)*
-- 📧 &nbsp; Reach me at **kavirathna125@gmail.com**
-- 🛠️ &nbsp; I build with **Python · React · Django · Node.js · AWS · LLMs**
-- 🌱 &nbsp; Currently learning **LangChain & RAG Pipelines · MLOps · System Design**
-- ⚡ &nbsp; Fun fact: I once sped up code retrieval by **~40%** using AST + FAISS 🔍
-- 💬 &nbsp; Ask me about **AI/ML, Cloud Architecture, Full Stack Dev**
-- 🚀 &nbsp; Motto: *"Ship fast. Learn faster. Build what matters."*
+<img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+
+- 👨‍💻 &nbsp; **AI/ML Engineer** & Full Stack Builder from **Dindigul, Tamil Nadu 🇮🇳**
+- 🎓 &nbsp; **B.Tech — Artificial Intelligence & Data Science**, SSM Institute of Engineering & Technology *(Expected May 2027)* · CGPA **7.97**
+- 🧪 &nbsp; Currently a **Full Stack MERN Developer Intern** @ Skill Hive Innovations
+- ☁️ &nbsp; **AWS Certified** — AI Practitioner & Cloud Practitioner
+- 🛠️ &nbsp; I build with **Python · TypeScript · React/Next.js · FastAPI · LangChain · AWS**
+- 🧠 &nbsp; I fine-tune LLMs (**QLoRA/PEFT**) and ship **RAG pipelines** end-to-end — not just notebooks
+- 🚀 &nbsp; Shipped **5 live AI products** this year, from crop-loan risk scoring to a startup simulation game
+- 💬 &nbsp; Ask me about **RAG, LLM fine-tuning, Cloud Architecture, or Full Stack Dev**
+- ⚡ &nbsp; Motto: *"Ship fast. Learn faster. Build what matters."*
 
 <br clear="right"/>
 
 ---
 
-<!-- BADGES: CONNECT WITH ME -->
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"/> Connect With Me
+## 📫 Connect With Me
 
 <p align="left">
-  <a href="mailto:kavirathna125@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/kavirathna612">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Kavi612">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <a href="mailto:kavirathna125@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/kavirathna612"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/Kavi612"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://portfolio-kavi06.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
 ---
 
-<!-- TECH STACK -->
 ## 🛠️ Tech Stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**Frameworks & Libraries**
+**AI / ML & Deep Learning**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-0E7C61?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![CLIP](https://img.shields.io/badge/CLIP-000000?style=flat-square&logo=openai&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-**Cloud & DevOps**
+**LLM & GenAI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq_LLaMA-F55036?style=flat-square)
+![Mistral](https://img.shields.io/badge/Mistral-FF7000?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-000000?style=flat-square)
+![QLoRA](https://img.shields.io/badge/QLoRA%2FPEFT-4B0082?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-00A67E?style=flat-square)
+
+**Web Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+
+**Cloud, Databases & Tools**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![AWS EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazon-ec2&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=aws-lambda&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS_VectorDB-4285F4?style=flat-square&logo=meta&logoColor=white)
-
-**Tools**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-4285F4?style=flat-square&logo=meta&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ---
 
-<!-- EXPERIENCE -->
 ## 💼 Experience
 
-| Role | Company | Duration | Location |
-|------|---------|----------|----------|
-| 🤖 AI-Powered Cloud Engineer Virtual Intern | **AWS Educate** | Jan 2026 – Mar 2026 | Remote |
-| ☁️ AWS Cloud Computing Virtual Intern | **NASSCOM & FutureSkills Prime** | Jan 2026 – Mar 2026 | Remote |
-| 🧠 AI/ML Developer Intern | **Techpuram, Madurai** | Nov 2025 | Remote |
-| 💻 Full Stack Developer Intern | **INNOVATE** | Jan 2025 – Mar 2025 | On-site |
-| 🌐 Junior Web Developer Intern | **Agaval Solutions** | Jun 2024 | Remote |
+<table>
+<tr><th>Role</th><th>Company</th><th>Duration</th><th>Location</th></tr>
+<tr>
+  <td>🧩 Full Stack MERN Developer Intern</td>
+  <td><b>Skill Hive Innovations</b></td>
+  <td>May 2026 – Present</td>
+  <td>Coimbatore</td>
+</tr>
+<tr>
+  <td>🧠 AI/ML Developer Intern</td>
+  <td><b>Techpuram, Madurai</b></td>
+  <td>Nov 2025 – May 2026</td>
+  <td>Remote</td>
+</tr>
+<tr>
+  <td>☁️ AI-Powered Cloud Engineer Virtual Intern</td>
+  <td><b>AWS Educate</b></td>
+  <td>Jan 2026 – Mar 2026</td>
+  <td>Remote</td>
+</tr>
+<tr>
+  <td>💻 AI & ML Intern</td>
+  <td><b>Gateway Software Solutions</b></td>
+  <td>Jul 2025</td>
+  <td>Coimbatore</td>
+</tr>
+</table>
 
-> 🏆 Earned **Grade O (Outstanding)** — highest performance grade at AWS Educate  
-> ⚡ Achieved **~40% faster code retrieval** using AST parsing + FAISS vector embeddings at Techpuram
+> 🏗️ Building **Invita** at Skill Hive — a community management app serving **500+ members** with role-based access, WhatsApp/email RSVP & live event streaming
+> ⚡ Engineered an **AST + FAISS** code-retrieval pipeline at Techpuram — **~40% faster** than naive text search
+> 🏆 Earned **Grade O (Outstanding)** — top performance grade at AWS Educate
+> 🏭 Trained in AI/ML at an **ISO 9001:2015 certified**, HP Enterprise delivery partner company
 
 ---
 
-<!-- FEATURED PROJECTS -->
 ## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 MedTrack</h3>
-      <p><strong>Stack:</strong> Python · HTML · AWS EC2 · S3</p>
-      <p>Cloud-hosted medical tracking application on AWS. Uses S3 for data storage and EC2 for compute, enabling real-time patient monitoring with high availability. Integrates RESTful APIs for automated data ingestion.</p>
-      <p>
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 CodeDescriber</h3>
-      <p><strong>Stack:</strong> Python · AST Parsing · NLP · HuggingFace · Jupyter</p>
-      <p>AI-powered tool that parses source code via Python's AST module, extracts function-level semantics, and uses Hugging Face Transformers to auto-generate human-readable documentation — cuts documentation time significantly.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-        <img src="https://img.shields.io/badge/NLP-8A2BE2?style=flat-square"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📈 Sales Forecasting</h3>
-      <p><strong>Stack:</strong> Python · Scikit-Learn · Pandas · Matplotlib · Seaborn</p>
-      <p>Trained and evaluated regression models on historical sales data to forecast future trends. Visualized insights using Matplotlib and Seaborn to support business decision-making with strong predictive accuracy.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💊 Prescription Check</h3>
-      <p><strong>Stack:</strong> Python</p>
-      <p>Automated prescription validation system using rule-based Python logic to verify drug name formats, dosage ranges, and interaction flags — reducing prescription error risk for end users.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Healthcare_AI-00C853?style=flat-square"/>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 BotStudio
+**Next.js · Supabase · pgvector · OpenRouter · BetterAuth**
+
+Full-stack **RAG chatbot builder** — upload PDF/DOCX/TXT, walk through a 6-step wizard, and get an embeddable AI chatbot via script tag. Local Xenova embeddings (384-dim), pgvector cosine similarity, confidence scoring & SHAP-style explainability, deployed 100% free-tier.
+
+🔗 [bot-studiov1.vercel.app](https://bot-studiov1.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 FarmCredit AI
+**FastAPI · XGBoost · SHAP · QLoRA · Mistral-7B · Streamlit**
+
+Crop-loan default prediction system — **AUC-ROC 0.962**, **89.1% accuracy** on 10K synthetic farmer records. Fine-tuned Mistral-7B with QLoRA for farmer-facing advisory generation, with SHAP-based risk explainability & PDF reports.
+
+🔗 [FarmCredit AI](https://farmcredit-m3o9ke6y7zquszdbitqhe4.streamlit.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 PixelPen AI
+**React · FastAPI · PyTorch · CLIP · BART-MNLI · Groq**
+
+AI content studio generating **5 coordinated outputs** — video script, image prompt, blog, social caption, and song — from a single topic. CLIP for style retrieval, zero-shot tone classification, and a custom PyTorch LSTM trained on Bach for bilingual (EN + Tamil) song generation.
+
+🔗 [pixelpen-ai.vercel.app](https://pixelpen-ai.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏙️ City Craft
+**React · Node.js · Groq LLaMA · Zustand · Framer Motion**
+
+Browser-based **AI startup simulation game** set across 3 Tamil Nadu cities — 6 founder archetypes, 15 civic problems, and 20 NPC stakeholders reacting live via Groq LLaMA 3.3-70B. Real-time expense ledger, reputation & bankruptcy systems.
+
+🔗 [city-craft.vercel.app](https://city-craft.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 DataPilot AI
+**React · FastAPI · Pandas · Scikit-learn · Groq · MongoDB**
+
+AI-powered spreadsheet analysis SaaS — upload CSV/Excel, auto-detect **7 issue types**, get AI-recommended cleaning with before/after comparisons. Groq-powered NL Q&A and insight generation, downloadable PDF reports with embedded charts.
+
+🔗 [datapilot-ej9z.vercel.app](https://datapilot-ej9z.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 More on my portfolio
+Explore the full build breakdowns, live demos, and write-ups for every project.
+
+🔗 [portfolio-kavi06.vercel.app](https://portfolio-kavi06.vercel.app)
+
+</td>
+</tr>
 </table>
 
 ---
 
-<!-- CERTIFICATIONS -->
 ## 🏅 Certifications
 
 <p align="left">
@@ -162,23 +225,21 @@
   <img src="https://img.shields.io/badge/AWS_Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
 </p>
 
-| Certification | Issuer | Valid Until |
-|--------------|--------|-------------|
-| 🤖 AWS Certified AI Practitioner | Amazon Web Services | Nov 2028 |
-| ☁️ AWS Certified Cloud Practitioner | Amazon Web Services | Mar 2029 |
+| Certification | Issuer | Valid |
+|---|---|---|
+| 🤖 AWS Certified AI Practitioner | Amazon Web Services | Nov 2025 – Nov 2028 |
+| ☁️ AWS Certified Cloud Practitioner | Amazon Web Services | Mar 2026 – Mar 2029 |
 
 ---
 
-<!-- EDUCATION -->
 ## 🎓 Education
 
-**B.Tech – Artificial Intelligence & Data Science**  
-🏫 SSM Institute of Engineering and Technology, Dindigul, Tamil Nadu  
-📅 Expected Graduation: May 2027
+**B.Tech — Artificial Intelligence & Data Science**
+🏫 SSM Institute of Engineering and Technology, Dindigul, Tamil Nadu
+📅 Expected Graduation: May 2027 &nbsp;|&nbsp; CGPA: **7.97**
 
 ---
 
-<!-- GITHUB STATS -->
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -191,34 +252,22 @@
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Kavi612&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
----
-
-<!-- ACTIVITY GRAPH -->
 ## 📈 Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kavi612&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 </p>
 
----
-
-<!-- PROFILE VIEWS & TROPHIES -->
 ## 🏆 GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Kavi612&theme=tokyonight&no-frame=true&row=1&column=6" width="95%"/>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kavi612&label=Profile%20Views&color=70A5FD&style=flat-square" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Kavi612?label=Followers&style=flat-square&color=70A5FD" alt="GitHub Followers"/>
-</p>
-
 ---
 
-<!-- FOOTER WAVE -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:6D28D9&height=120&section=footer" width="100%"/>
 </p>
 
 <p align="center">
